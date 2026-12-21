@@ -441,6 +441,7 @@ Set the following environment variables in the Vercel dashboard:
 | `OPENROUTER_API_KEY` | Optional | From [openrouter.ai](https://openrouter.ai) |
 | `DEEPSEEK_API_KEY` | Optional | From [platform.deepseek.com](https://platform.deepseek.com) |
 | `OPENAI_API_KEY` | Optional | From [platform.openai.com](https://platform.openai.com) |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 The platform functions without API keys via LLM7 fallback.
 
