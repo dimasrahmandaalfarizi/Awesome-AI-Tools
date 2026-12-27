@@ -230,6 +230,7 @@ export const TAGS: Tag[] = [
 ]
 
 export const TOOLS: Tool[] = [
+  {"id":"tool-lobbyclip","name":"LobbyClip","slug":"lobbyclip","description":"Create short AI duo videos from two photos of friends, couples, or pets. Paid video generation from $4.99; free photo-layout preview and eligibility-limited one-time trial.","website":"https://www.lobbyclip.com/","pricing":"Paid","isOpenSource":false,"platform":["Web"],"categoryId":"cat-7","tags":["video-generation","photo-animation"],"lastUpdated":"2026-12-27","featured":false,"createdAt":"2026-12-27T14:00:00.000Z"},
 
   {
     "id": "tool-gen-b2-1787385356481-0",
